@@ -1,0 +1,1031 @@
+{
+  "category": "electronics",
+  "products": [
+    {
+      "id": "elec-001",
+      "name": "Apple iPhone 14 Pro Max",
+      "brand": "Apple",
+      "description": "The iPhone 14 Pro Max features a 6.7-inch Super Retina XDR display with Always-On and ProMotion. Powered by the A16 Bionic chip, advanced triple-camera system, and crash detection.",
+      "price": 1199,
+      "imageUrl": "https://m.media-amazon.com/images/I/61YSNhAb00L._AC_SL1500_.jpg",
+      "colors": [
+        "Deep Purple",
+        "Gold",
+        "Silver",
+        "Space Black"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-002",
+        "elec-003"
+      ]
+    },
+    {
+      "id": "elec-002",
+      "name": "Samsung Galaxy S23 Ultra",
+      "brand": "Samsung",
+      "description": "Samsung Galaxy S23 Ultra with 6.8-inch QHD+ AMOLED display, Snapdragon 8 Gen 2 processor, 200MP quad-camera setup, and S-Pen support.",
+      "price": 1099,
+      "imageUrl": "https://m.media-amazon.com/images/I/61VfL-aiToL._AC_SL1500_.jpg",
+      "colors": [
+        "Green",
+        "Phantom Black",
+        "Cream",
+        "Lavender"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-001",
+        "elec-004"
+      ]
+    },
+    {
+      "id": "elec-003",
+      "name": "Sony WH-1000XM5 Wireless Headphones",
+      "brand": "Sony",
+      "description": "Industry-leading noise-cancelling wireless headphones with premium sound quality, 30 hours battery life, and adaptive sound control.",
+      "price": 399,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-002",
+        "elec-005"
+      ]
+    },
+    {
+      "id": "elec-004",
+      "name": "Dell XPS 13 Laptop",
+      "brand": "Dell",
+      "description": "Dell XPS 13 with 13.4-inch InfinityEdge display, Intel Core i7 13th Gen processor, 16GB RAM, 512GB SSD, Windows 11.",
+      "price": 1499,
+      "imageUrl": "https://m.media-amazon.com/images/I/71rdM2sXjBL._AC_SL1500_.jpg",
+      "colors": [
+        "Platinum Silver",
+        "Frost White"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-005",
+        "elec-006"
+      ]
+    },
+    {
+      "id": "elec-005",
+      "name": "Apple MacBook Air M2",
+      "brand": "Apple",
+      "description": "Apple MacBook Air M2 with 13.6-inch Liquid Retina display, Apple M2 chip, 8GB RAM, 256GB SSD, macOS Ventura.",
+      "price": 1199,
+      "imageUrl": "https://m.media-amazon.com/images/I/71jG+e7roXL._AC_SL1500_.jpg",
+      "colors": [
+        "Midnight",
+        "Starlight",
+        "Silver",
+        "Space Gray"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-004",
+        "elec-007"
+      ]
+    },
+    {
+      "id": "elec-006",
+      "name": "HP Spectre x360 Convertible Laptop",
+      "brand": "HP",
+      "description": "HP Spectre x360 14-inch OLED convertible laptop with Intel Core i7, 16GB RAM, 1TB SSD, and Windows 11.",
+      "price": 1599,
+      "imageUrl": "https://m.media-amazon.com/images/I/81rWqojUbxL._AC_SL1500_.jpg",
+      "colors": [
+        "Nightfall Black",
+        "Poseidon Blue"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-004",
+        "elec-008"
+      ]
+    },
+    {
+      "id": "elec-007",
+      "name": "Sample Electronic Product 7",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 7.",
+      "price": 135,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-006",
+        "elec-005"
+      ]
+    },
+    {
+      "id": "elec-008",
+      "name": "Sample Electronic Product 8",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 8.",
+      "price": 140,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-007",
+        "elec-006"
+      ]
+    },
+    {
+      "id": "elec-009",
+      "name": "Sample Electronic Product 9",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 9.",
+      "price": 145,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-008",
+        "elec-007"
+      ]
+    },
+    {
+      "id": "elec-010",
+      "name": "Sample Electronic Product 10",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 10.",
+      "price": 150,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-009",
+        "elec-008"
+      ]
+    },
+    {
+      "id": "elec-011",
+      "name": "Sample Electronic Product 11",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 11.",
+      "price": 155,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-010",
+        "elec-009"
+      ]
+    },
+    {
+      "id": "elec-012",
+      "name": "Sample Electronic Product 12",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 12.",
+      "price": 160,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-011",
+        "elec-010"
+      ]
+    },
+    {
+      "id": "elec-013",
+      "name": "Sample Electronic Product 13",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 13.",
+      "price": 165,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-012",
+        "elec-011"
+      ]
+    },
+    {
+      "id": "elec-014",
+      "name": "Sample Electronic Product 14",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 14.",
+      "price": 170,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-013",
+        "elec-012"
+      ]
+    },
+    {
+      "id": "elec-015",
+      "name": "Sample Electronic Product 15",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 15.",
+      "price": 175,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-014",
+        "elec-013"
+      ]
+    },
+    {
+      "id": "elec-016",
+      "name": "Sample Electronic Product 16",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 16.",
+      "price": 180,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-015",
+        "elec-014"
+      ]
+    },
+    {
+      "id": "elec-017",
+      "name": "Sample Electronic Product 17",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 17.",
+      "price": 185,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-016",
+        "elec-015"
+      ]
+    },
+    {
+      "id": "elec-018",
+      "name": "Sample Electronic Product 18",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 18.",
+      "price": 190,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-017",
+        "elec-016"
+      ]
+    },
+    {
+      "id": "elec-019",
+      "name": "Sample Electronic Product 19",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 19.",
+      "price": 195,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-018",
+        "elec-017"
+      ]
+    },
+    {
+      "id": "elec-020",
+      "name": "Sample Electronic Product 20",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 20.",
+      "price": 200,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-019",
+        "elec-018"
+      ]
+    },
+    {
+      "id": "elec-021",
+      "name": "Sample Electronic Product 21",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 21.",
+      "price": 205,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-020",
+        "elec-019"
+      ]
+    },
+    {
+      "id": "elec-022",
+      "name": "Sample Electronic Product 22",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 22.",
+      "price": 210,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-021",
+        "elec-020"
+      ]
+    },
+    {
+      "id": "elec-023",
+      "name": "Sample Electronic Product 23",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 23.",
+      "price": 215,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-022",
+        "elec-021"
+      ]
+    },
+    {
+      "id": "elec-024",
+      "name": "Sample Electronic Product 24",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 24.",
+      "price": 220,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-023",
+        "elec-022"
+      ]
+    },
+    {
+      "id": "elec-025",
+      "name": "Sample Electronic Product 25",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 25.",
+      "price": 225,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-024",
+        "elec-023"
+      ]
+    },
+    {
+      "id": "elec-026",
+      "name": "Sample Electronic Product 26",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 26.",
+      "price": 230,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-025",
+        "elec-024"
+      ]
+    },
+    {
+      "id": "elec-027",
+      "name": "Sample Electronic Product 27",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 27.",
+      "price": 235,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-026",
+        "elec-025"
+      ]
+    },
+    {
+      "id": "elec-028",
+      "name": "Sample Electronic Product 28",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 28.",
+      "price": 240,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-027",
+        "elec-026"
+      ]
+    },
+    {
+      "id": "elec-029",
+      "name": "Sample Electronic Product 29",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 29.",
+      "price": 245,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-028",
+        "elec-027"
+      ]
+    },
+    {
+      "id": "elec-030",
+      "name": "Sample Electronic Product 30",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 30.",
+      "price": 250,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-029",
+        "elec-028"
+      ]
+    },
+    {
+      "id": "elec-031",
+      "name": "Sample Electronic Product 31",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 31.",
+      "price": 255,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-030",
+        "elec-029"
+      ]
+    },
+    {
+      "id": "elec-032",
+      "name": "Sample Electronic Product 32",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 32.",
+      "price": 260,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-031",
+        "elec-030"
+      ]
+    },
+    {
+      "id": "elec-033",
+      "name": "Sample Electronic Product 33",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 33.",
+      "price": 265,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-032",
+        "elec-031"
+      ]
+    },
+    {
+      "id": "elec-034",
+      "name": "Sample Electronic Product 34",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 34.",
+      "price": 270,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-033",
+        "elec-032"
+      ]
+    },
+    {
+      "id": "elec-035",
+      "name": "Sample Electronic Product 35",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 35.",
+      "price": 275,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-034",
+        "elec-033"
+      ]
+    },
+    {
+      "id": "elec-036",
+      "name": "Sample Electronic Product 36",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 36.",
+      "price": 280,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-035",
+        "elec-034"
+      ]
+    },
+    {
+      "id": "elec-037",
+      "name": "Sample Electronic Product 37",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 37.",
+      "price": 285,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-036",
+        "elec-035"
+      ]
+    },
+    {
+      "id": "elec-038",
+      "name": "Sample Electronic Product 38",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 38.",
+      "price": 290,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-037",
+        "elec-036"
+      ]
+    },
+    {
+      "id": "elec-039",
+      "name": "Sample Electronic Product 39",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 39.",
+      "price": 295,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-038",
+        "elec-037"
+      ]
+    },
+    {
+      "id": "elec-040",
+      "name": "Sample Electronic Product 40",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 40.",
+      "price": 300,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-039",
+        "elec-038"
+      ]
+    },
+    {
+      "id": "elec-041",
+      "name": "Sample Electronic Product 41",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 41.",
+      "price": 305,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-040",
+        "elec-039"
+      ]
+    },
+    {
+      "id": "elec-042",
+      "name": "Sample Electronic Product 42",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 42.",
+      "price": 310,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-041",
+        "elec-040"
+      ]
+    },
+    {
+      "id": "elec-043",
+      "name": "Sample Electronic Product 43",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 43.",
+      "price": 315,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-042",
+        "elec-041"
+      ]
+    },
+    {
+      "id": "elec-044",
+      "name": "Sample Electronic Product 44",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 44.",
+      "price": 320,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-043",
+        "elec-042"
+      ]
+    },
+    {
+      "id": "elec-045",
+      "name": "Sample Electronic Product 45",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 45.",
+      "price": 325,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-044",
+        "elec-043"
+      ]
+    },
+    {
+      "id": "elec-046",
+      "name": "Sample Electronic Product 46",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 46.",
+      "price": 330,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-045",
+        "elec-044"
+      ]
+    },
+    {
+      "id": "elec-047",
+      "name": "Sample Electronic Product 47",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 47.",
+      "price": 335,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-046",
+        "elec-045"
+      ]
+    },
+    {
+      "id": "elec-048",
+      "name": "Sample Electronic Product 48",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 48.",
+      "price": 340,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-047",
+        "elec-046"
+      ]
+    },
+    {
+      "id": "elec-049",
+      "name": "Sample Electronic Product 49",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 49.",
+      "price": 345,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-048",
+        "elec-047"
+      ]
+    },
+    {
+      "id": "elec-050",
+      "name": "Sample Electronic Product 50",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 50.",
+      "price": 350,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-049",
+        "elec-048"
+      ]
+    },
+    {
+      "id": "elec-051",
+      "name": "Sample Electronic Product 51",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 51.",
+      "price": 355,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-050",
+        "elec-049"
+      ]
+    },
+    {
+      "id": "elec-052",
+      "name": "Sample Electronic Product 52",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 52.",
+      "price": 360,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-051",
+        "elec-050"
+      ]
+    },
+    {
+      "id": "elec-053",
+      "name": "Sample Electronic Product 53",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 53.",
+      "price": 365,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-052",
+        "elec-051"
+      ]
+    },
+    {
+      "id": "elec-054",
+      "name": "Sample Electronic Product 54",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 54.",
+      "price": 370,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-053",
+        "elec-052"
+      ]
+    },
+    {
+      "id": "elec-055",
+      "name": "Sample Electronic Product 55",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 55.",
+      "price": 375,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-054",
+        "elec-053"
+      ]
+    },
+    {
+      "id": "elec-056",
+      "name": "Sample Electronic Product 56",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 56.",
+      "price": 380,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-055",
+        "elec-054"
+      ]
+    },
+    {
+      "id": "elec-057",
+      "name": "Sample Electronic Product 57",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 57.",
+      "price": 385,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-056",
+        "elec-055"
+      ]
+    },
+    {
+      "id": "elec-058",
+      "name": "Sample Electronic Product 58",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 58.",
+      "price": 390,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-057",
+        "elec-056"
+      ]
+    },
+    {
+      "id": "elec-059",
+      "name": "Sample Electronic Product 59",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 59.",
+      "price": 395,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-058",
+        "elec-057"
+      ]
+    },
+    {
+      "id": "elec-060",
+      "name": "Sample Electronic Product 60",
+      "brand": "GenericBrand",
+      "description": "This is a sample description for product 60.",
+      "price": 400,
+      "imageUrl": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_SL1500_.jpg",
+      "colors": [
+        "Black",
+        "Silver"
+      ],
+      "warranty": "1 Year Manufacturer Warranty",
+      "similarProducts": [
+        "elec-059",
+        "elec-058"
+      ]
+    }
+  ]
+}
